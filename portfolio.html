@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Pragna S</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm Pragna</h1>
+            <p>I'm a passionate engineering student from India who loves turning ideas into powerful
+                tech solutions. I enjoy building intelligent full-stack applications that don't just look good, but
+                actually
+                solve real-world problems.
+            </p>
+            <div class="hero-links">
+                <a href="https://github.com/pragna0409" target="_blank" rel="noopener noreferrer"
+                    class="hero-link-btn"><img src="images/da.png" alt="GitHub"></a>
+                <a href="https://www.linkedin.com/in/pragna-s-5aa682285/" target="_blank" rel="noopener noreferrer"
+                    class="hero-link-btn"><img src="images/link.png" alt="LinkedIn"></a>
+                <a href="mailto:pragnabharadwaj09@gmail.com" class="hero-link-btn"><img src="images/py (8).png"
+                        alt="Email"></a>
+                <a href="" target="_blank" rel="" class="hero-link-btn"><img src="images/down.png" alt="resume"></a>
+            </div>
+        </div>
+        <div class="person-card">
+            <div class="person-card-header">
+                <span class="pc-keyword">class</span> <span class="pc-classname">Person</span> <span
+                    class="pc-brace">{</span>
+            </div>
+            <div class="person-card-body">
+                <div class="pc-line"><span class="pc-method">constructor</span><span class="pc-paren">()</span> <span
+                        class="pc-brace">{</span></div>
+                <div class="pc-line pc-indent"><span class="pc-this">this</span>.<span class="pc-prop">name</span> =
+                    <span class="pc-string">"Pragna S Bharadwaj"</span>;
+                </div>
+                <div class="pc-line pc-indent"><span class="pc-this">this</span>.<span class="pc-prop">role</span> =
+                    <span class="pc-string">"Engineering Student | Full Stack Developer | ML Enthusiast"</span>;
+                </div>
+                <div class="pc-line pc-indent"><span class="pc-this">this</span>.<span class="pc-prop">traits</span> =
+                    [<span class="pc-string">"BUILDER"</span>, <span class="pc-string">"PROBLEM SOLVER"</span>, <span
+                        class="pc-string">"INNOVATOR"</span>];</div>
+                <div class="pc-line pc-indent"><span class="pc-this">this</span>.<span class="pc-prop">age</span> =
+                    <span class="pc-num" id="pc-age"></span>;
+                </div>
+                <div class="pc-line pc-indent"><span class="pc-this">this</span>.<span class="pc-prop">location</span> =
+                    <span class="pc-string">"Bangalore, India"</span>;
+                </div>
+                <div class="pc-line"><span class="pc-brace">}</span></div>
+            </div>
+            <div class="person-card-footer"><span class="pc-brace">}</span></div>
+        </div>
+    </div>
+    <script>
+        document.getElementById('pc-age').textContent = new Date().getFullYear() - 2004;
+    </script>
+    <main>
+        <section id="home">
+            <h1>Portfolio</h1>
+            <p>This is a portfolio of my work.</p>
+        </section>
+        <div>
+            <section id="about" class="about-section">
+                <h1>About Me</h1>
+                <p>I’ve been exploring development beyond the classroom experimenting with machine learning models,
+                    building web platforms, and diving deep into AI-driven systems. I love working at the intersection
+                    of
+                    technology and impact, especially in areas like health-tech innovation.
+                    I enjoy crafting clean UIs, designing smart backend logic, and training models that make systems
+                    feel
+                    intuitive. Solving complex problems, debugging at 2 AM, and finally seeing everything work?
+                    That’s my kind of dopamine.</p>
+
+                <p>Beyond code, I’m constantly curious about systems, patterns, human behavior, and how technology can
+                    empower people.</p>
+
+                <p>Still learning. Still building. Always improving.</p>
+            </section>
+        </div>
+
+        <section id="skills">
+            <h1>Skills</h1>
+            <div class="skills-grids">
+
+                <div class="skill-card"><img src="images/html.png" alt="html"></div>
+                <div class="skill-card"><img src="images/css.png" alt="css"></div>
+                <div class="skill-card"><img src="images/py.png" alt="python"></div>
+                <div class="skill-card"><img src="images/rect.png" alt="react"></div>
+                <div class="skill-card"><img src="images/njs.png" alt="node"></div>
+                <div class="skill-card"><img src="images/c.png" alt="c"></div>
+                <div class="skill-card"><img src="images/java.png" alt="java"></div>
+                <div class="skill-card"><img src="images/js.png" alt="java script"></div>
+                <div class="skill-card"><img src="images/mongo.png" alt="mongo"></div>
+                <div class="skill-card"><img src="images/sql.png" alt="sql"></div>
+
+            </div>
+        </section>
+        <section id="projects">
+            <h1>Projects</h1>
+            <div class="project-card">
+                <div class="project-preview">
+                    <iframe src="https://linux-alpha-eight.vercel.app/" title="Linux Workshop Website"
+                        loading="lazy"></iframe>
+                </div>
+                <div class="project-info">
+                    <h3>Linux Workshop Website</h3>
+                    <a href="https://linux-alpha-eight.vercel.app/" target="_blank" rel="noopener noreferrer">🔗 Visit
+                        Site →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h1>Let's Connect</h1>
+            <p class="contact-sub">Have an idea, opportunity, or just want to say hi? Drop me a message!</p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Name</label>
+                    <input type="text" id="contactName" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email</label>
+                    <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" name="message" rows="5" placeholder="What's on your mind?"
+                        required></textarea>
+                </div>
+                <button type="submit" class="contact-btn" id="contactSubmit">
+                    <span id="btnText">Send Message </span>
+                </button>
+                <p class="contact-feedback" id="contactFeedback"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portfolio</p>
+    </footer>
+</body>
+
+
+</html>
